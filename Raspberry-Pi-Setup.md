@@ -1,5 +1,3 @@
-# Raspberry Pi Setup
-
 _Three ways: Traditional, Headless and Gadget Mode_
 
 Requirements:
@@ -55,32 +53,3 @@ Host can [share* internet](http://www.wikihow.com/Share-an-Internet-Connection) 
 
   * Linux and Mac just work
   * instructions for [Windows](http://www.circuitbasics.com/raspberry-pi-zero-ethernet-gadget/)
-
-
-![Raspberry Pi Family Picture](http://raspi.tv/wp-content/uploads/2017/03/Pi-Family-Photo-Master-Feb2017_700.jpg)
-
-_[Raspberry Pi Family Picture from RasPi.tv](http://raspi.tv/2017/new-raspberry-pi-family-photo-28-feb-2017)_
-
-# Congratulations! 🥇
-
-_now what?_
-
-`sudo apt-get update -y && sudo apt-get upgrade -y`
-
-`sudo raspi-config`
-
-`sudo reboot`
-
-`sudo apt-get install git`
-
-`sudo shutdown -h now`
-
-Learn basic linux commands!
-
-***
-
-Written for my [Devcon code camp](http://devcon.ph/events/raspberry-pi-code-camp)
-
-©️ @JosefMonje
-
-🐦 :octocat: 
